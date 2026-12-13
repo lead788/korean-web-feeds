@@ -1,0 +1,53 @@
+{
+  "name": "korean-web-feeds",
+  "version": "1.0.0",
+  "description": "정부 지원사업, 국내 채용공고·채용 신호, 기업·부동산 뉴스를 한 키로 모으는 Node.js 라이브러리 | Collect Korean government subsidies, job postings and hiring signals, company and real-estate news with one key.",
+  "keywords": [
+    "korean",
+    "korea",
+    "subsidy",
+    "government-grants",
+    "job-postings",
+    "hiring",
+    "company-news",
+    "realestate-news",
+    "지원사업",
+    "채용공고",
+    "기업뉴스",
+    "apick"
+  ],
+  "license": "MIT",
+  "author": "APICK (https://apick.app)",
+  "homepage": "https://apick.app/dev_guide/subsidy_program?utm_source=npm&utm_medium=lib&utm_campaign=korean-web-feeds",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lead788/korean-web-feeds.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lead788/korean-web-feeds/issues"
+  },
+  "main": "./src/index.cjs",
+  "module": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "sideEffects": false
+}
