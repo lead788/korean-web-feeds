@@ -1,6 +1,6 @@
 {
   "name": "korean-web-feeds",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "정부 지원사업, 국내 채용공고·채용 신호, 기업·부동산 뉴스를 한 키로 모으는 Node.js 라이브러리 | Collect Korean government subsidies, job postings and hiring signals, company and real-estate news with one key. | subsidies(), jobPostings(), hiringSignals(), companyNews() +1 | APICK REST API client",
   "keywords": [
     "korean",
